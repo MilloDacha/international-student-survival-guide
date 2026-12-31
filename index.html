@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survival Guide for international students in Paris</title>
+<meta name="description" content="Stuck on housing, a bank account, your visa or a job? Pick your problem and get the steps and the right website.">
+<meta property="og:title" content="Survival Guide for international students in Paris">
+<meta property="og:description" content="Stuck on housing, a bank account, your visa or a job? Pick your problem and get the steps and the right website.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top sky"><div class="wrap"><a class="brand" href="index.html">Survival Guide</a><nav aria-label="Main"><a href="index.html" aria-current="page">Problems</a><a href="just-arrived.html">Just arrived</a><a href="housing.html">Housing</a><a href="money.html">Money</a><a href="links.html">All links</a><a class="sos" href="#help">Urgent help</a></nav></div></header>
+<main id="main">
+<section class="sky" id="ask"><div class="wrap head">
+<h1>What are you stuck on?</h1>
+<p class="lead">Pick the sentence that sounds like you. We tell you what to do first and which website to open.</p>
+<form id="search" role="search"><label for="q">Or search, in English or French</label><input id="q" type="search" autocomplete="off" placeholder="Try: how do I open a bank account"></form>
+<p id="count" class="sr" role="status"></p>
+<div id="urgent" hidden></div>
+<p id="none" hidden>Nothing matches. Try a simpler word, or write to <a href="mailto:international.office@skema.edu">international.office@skema.edu</a>.</p>
+<div id="ask-grid"><div><div id="problems"></div><div id="found" hidden><h3>Websites that match</h3><ul id="found-links"></ul></div></div><div id="answer" hidden></div></div>
+</div></section>
+<section class="tools"><div class="wrap">
+<div><h2>Just arrived?</h2><p>Every step in the order that works, with what to bring. Tick them off as you go.</p><a class="btn" href="just-arrived.html">See the steps</a></div>
+<div><h2>What will moving in cost?</h2><p>Add up rent, deposit and fees before you sign, and compare residences near campus.</p><a class="btn" href="housing.html">Work it out</a></div>
+<div><h2>Will my money last?</h2><p>Put in what you have and what you spend. See what is left each month.</p><a class="btn" href="money.html">Check my budget</a></div>
+</div></section>
+</main>
+<section class="help" id="help"><div class="wrap"><h2>Urgent help</h2><a class="n" href="tel:15"><b>15</b>Medical</a><a class="n" href="tel:17"><b>17</b>Police</a><a class="n" href="tel:18"><b>18</b>Fire</a><a class="n" href="tel:112"><b>112</b>Any emergency</a><a class="n" href="sms:114"><b>114</b>Text, if deaf or can’t speak</a><a class="n" href="tel:3114"><b>3114</b>Suicide prevention, 24/7</a><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F33954" target="_blank" rel="noopener">Official list</a></div></section>
+<footer class="wrap foot"><p>Made by students of Common Ground, a SKEMA course project, for the Grand Paris campus. This is not an official SKEMA website, and no residence or company pays us.</p><p>Rules change. Always confirm on the official page. Facts checked on <span data-checked></span>. <a href="links.html#about">About this guide</a></p></footer>
+<noscript><p class="wrap">This guide needs JavaScript. For help without it, write to international.office@skema.edu.</p></noscript>
+<script src="data.js"></script>
+<script src="search.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
