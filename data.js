@@ -62,10 +62,10 @@ const TOPICS = [
   { id: 'job', say: 'I need a job or an internship', title: 'Finding work',
     intro: 'If you are from outside the EU, EEA and Switzerland, your student visa lets you work up to 964 hours a year. SKEMA doesn’t place you, but it does coach you.',
     steps: ['For part-time work, start with Jobaviz, the student job site run by CROUS.',
-      'For internships, book a SKEMA career consultant and go to the recruitment events.',
+      'For internships, book a SKEMA career consultant and go to the career events.',
       'Practise French. Most local employers expect it.',
       'Don’t work as a freelancer: a student permit doesn’t allow it.'],
-    go: [['Find a student job', 'https://www.jobaviz.fr', 'Jobaviz'], ['See recruitment events', 'https://www.skema.edu/en/recruitment-events', 'SKEMA'], ['Meet alumni', 'https://alumni.skema.edu/en/', 'SKEMA Alumni'], ['Check your right to work', 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=en', 'Service-Public']],
+    go: [['Find a student job', 'https://www.jobaviz.fr', 'Jobaviz'], ['Book a SKEMA career consultant', URLS.compass, 'Compass, Talent and Careers'], ['Meet alumni', 'https://alumni.skema.edu/en/', 'SKEMA Alumni'], ['Check your right to work', 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=en', 'Service-Public']],
     tip: 'Start networking earlier.',
     words: 'job jobs work working travail emploi internship intern stage career network networking linkedin cv resume part-time hours salary employer jobaviz alumni freelance contract alternance apprenticeship company' },
   { id: 'money', say: 'My money runs out too fast', title: 'Living on a student budget',
@@ -104,9 +104,9 @@ const TOPICS = [
   { id: 'french', say: 'My French isn’t good enough, or classes feel different', title: 'French language and study culture',
     intro: 'Ten of the 18 students we asked found the teaching style in France hard at first. You are not behind.',
     steps: ['Say bonjour first, in every shop, office and email.',
-      'Take a free course from home. The French government’s starts at beginner level.',
+      'Take a free course from home. There are apps for beginners and courses made for students.',
       'Lost in class? Ask the lecturer early what they expect, and compare notes with your group.'],
-    go: [['Start a free French course', 'https://www.fun-mooc.fr/fr/cours/vivre-en-france-a1/', 'FUN MOOC'], ['Practise with short videos', 'https://apprendre.tv5monde.com/en', 'TV5MONDE'], ['See how SKEMA teaches', URLS.compass, 'SKEMA Compass']],
+    go: [['Choose a free French course or app', 'https://international.univ-grenoble-alpes.fr/come-to-uga/learning-french/online/', 'Université Grenoble Alpes'], ['See how SKEMA teaches', URLS.compass, 'SKEMA Compass']],
     tip: 'Learn French before coming. Make friends outside your nationality.',
     words: 'french francais language langue learn course english speak translate translation culture shock class classes lecture lectures teacher professor teaching study studies exam grade group bonjour' },
   { id: 'campus', say: 'When is campus open, and where do I eat?', title: 'Campus life',
@@ -155,8 +155,8 @@ const HOMES = [
 const LINKS = [
   { name: 'Housing', links: [['Studapart for SKEMA', URLS.studapart], ['SKEMA accommodation page', 'https://www.skema.edu/en/accommodation'], ['CROUS residences', URLS.crous], ['Visale guarantor', URLS.visale], ['ARPEJ Suresnes', 'https://www.arpej.fr/fr/residence/etudiante-suresnes/'], ['The Place, Suresnes', 'https://nomadcampus.com/residence/the-place'], ['Canvas La Défense', 'https://www.canvas-world.com/en/locations/france/paris/la-defense-students'], ['YouFirst Campus', 'https://campus.youfirst.co/fr/residences-etudiantes']] },
   { name: 'Paperwork', links: [['Visa and permit portal', URLS.anef], ['Student permit rules', URLS.permitRule], ['Health registration (ameli)', URLS.ameli], ['Housing aid (CAF)', 'https://www.caf.fr'], ['New housing aid rule', URLS.aplRule], ['Right to a bank account', 'https://www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte-bancaire'], ['Tax stamps', 'https://timbres.impots.gouv.fr/'], ['Income tax', 'https://www.impots.gouv.fr']] },
-  { name: 'SKEMA', links: [['Compass, Grand Paris', URLS.compass], ['Compass, all campuses', 'https://linktr.ee/skemacompass'], ['International students', 'https://www.skema.edu/en/international-students'], ['Recruitment events', 'https://www.skema.edu/en/recruitment-events'], ['SKEMA KARE support', 'https://www.skema.edu/en/student-health-services'], ['Financial support', 'https://www.skema.edu/en/financial-support'], ['Student portal (login)', 'https://students.skema.edu/']] },
-  { name: 'Life in Paris', links: [['Kosmopolitans club', 'https://www.skema.edu/fr/associations/kosmopolitans'], ['All student clubs', 'https://www.skema.edu/fr/vie-associative'], ['Sport at SKEMA', 'https://www.skema.edu/en/sport-skema'], ['Campus address and access', 'https://www.skema.edu/en/campus/paris'], ['Travel passes', URLS.passes], ['RATP transport', 'https://www.ratp.fr/en/'], ['Doctolib', 'https://www.doctolib.fr'], ['Jobaviz student jobs', 'https://www.jobaviz.fr'], ['Free French course', 'https://www.fun-mooc.fr/fr/cours/vivre-en-france-a1/']] }
+  { name: 'SKEMA', links: [['Compass, Grand Paris', URLS.compass], ['Compass, all campuses', 'https://linktr.ee/skemacompass'], ['International students', 'https://www.skema.edu/en/international-students'], ['SKEMA KARE support', 'https://www.skema.edu/en/student-health-services'], ['Financial support', 'https://www.skema.edu/en/financial-support'], ['Student portal (login)', 'https://students.skema.edu/']] },
+  { name: 'Life in Paris', links: [['Kosmopolitans club', 'https://www.skema.edu/fr/associations/kosmopolitans'], ['All student clubs', 'https://www.skema.edu/fr/vie-associative'], ['Sport at SKEMA', 'https://www.skema.edu/en/sport-skema'], ['Campus address and access', 'https://www.skema.edu/en/campus/paris'], ['Travel passes', URLS.passes], ['RATP transport', 'https://www.ratp.fr/en/'], ['Doctolib', 'https://www.doctolib.fr'], ['Jobaviz student jobs', 'https://www.jobaviz.fr'], ['Free French courses', 'https://international.univ-grenoble-alpes.fr/come-to-uga/learning-french/online/']] }
 ];
 
 /* Shown above every other search result. */
